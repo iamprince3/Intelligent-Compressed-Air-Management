@@ -1,0 +1,5 @@
+*.pdf binary
+*.project binary
+*.webp binary
+*.st -text
+Source_Code/Ladder_Logic/*.xml -text

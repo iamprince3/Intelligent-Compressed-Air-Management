@@ -1,0 +1,17 @@
+# CODESYS sidecars and generated output
+*.opt
+*.~u
+*.precompilecache
+*.compileinfo
+*.bootinfo
+*.bootinfo_guids
+*.log
+*.pfx
+*.p12
+*.pem
+*.key
+.env
+.env.*
+__pycache__/
+.venv/
+venv/
