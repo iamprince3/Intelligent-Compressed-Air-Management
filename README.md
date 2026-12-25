@@ -66,3 +66,11 @@ The native alarm table showed the system fault. The inspected project contains t
 The sequencing pattern is relevant to utility air systems and other multi-unit services. A physical design would additionally require calibrated receiver dynamics, minimum run/off times, equipment-specific protection, a validated electrical load model and independent safety engineering. Next simulation checks: isolated failover, three-machine duty rotation, high-demand shortage and timed trace captures.
 
 **Author:** Prince Kumar · B.Tech Electrical Engineering · Sandip University, Nashik, Maharashtra, India · Academic year 2026–2027.
+
+## Restore integrity and licensing
+
+- [Verified native restore instructions](Documentation/Restore_Verification.md)
+- [SHA-256 file manifest](SHA256SUMS.txt)
+- [MIT license](LICENSE) for original application software, subject to the [licensing scope](LICENSE-SCOPE.md).
+
+The native project and evidence are preserved, not replaced by a reconstructed demo. Review the restore-verification notes for checks performed and remaining limits. The project is a virtual CODESYS simulation, not a commissioned or safety-certified industrial control system.
