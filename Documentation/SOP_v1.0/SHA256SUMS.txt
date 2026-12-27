@@ -1,0 +1,2 @@
+9ac9fb470ae88fb78544a32b3d27c899ff595da02ab1e369ea761a6c8e3ced46  Intelligent-Compressed-Air-Management_Technical_Report_and_SOP_v1.0.md
+d78cf0704336d950f086f0c0d838c375c3ca3a86fde5790eb78346a805c57bd6  Intelligent-Compressed-Air-Management_Technical_Report_and_SOP_v1.0.pdf

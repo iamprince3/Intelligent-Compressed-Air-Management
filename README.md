@@ -74,3 +74,9 @@ The sequencing pattern is relevant to utility air systems and other multi-unit s
 - [MIT license](LICENSE) for original application software, subject to the [licensing scope](LICENSE-SCOPE.md).
 
 The native project and evidence are preserved, not replaced by a reconstructed demo. Review the restore-verification notes for checks performed and remaining limits. The project is a virtual CODESYS simulation, not a commissioned or safety-certified industrial control system.
+
+## Technical report and new-PC SOP (v1.0)
+
+[Technical report & SOP (PDF)](Documentation/SOP_v1.0/Intelligent-Compressed-Air-Management_Technical_Report_and_SOP_v1.0.pdf) · [GitHub-readable SOP and Mermaid flowchart](Documentation/SOP_v1.0/Intelligent-Compressed-Air-Management_Technical_Report_and_SOP_v1.0.md) · [Supplement SHA-256 checksums](Documentation/SOP_v1.0/SHA256SUMS.txt).
+
+The revised documentation uses recorded repository evidence, distinguishes historical and native/browser simulation results, and does not claim a fresh runtime or physical deployment. Existing engineering reports and restore artifacts remain unchanged.
